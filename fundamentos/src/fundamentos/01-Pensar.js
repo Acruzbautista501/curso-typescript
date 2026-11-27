@@ -175,5 +175,3 @@ const precioTotal = subTotal - descuento
 console.log("Subtotal:", subTotal)
 console.log("Descuento aplicado:", descuento)
 console.log("Total a pagar:", precioTotal)
-
-
